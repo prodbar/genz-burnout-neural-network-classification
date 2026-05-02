@@ -1,0 +1,16 @@
+*.xlsx
+*.csv
+*.zip
+*.RData
+*.rda
+*.mp4
+*.docx
+*.pptx
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.Rhistory
+.Rproj.user/
+.DS_Store
+Thumbs.db
+
