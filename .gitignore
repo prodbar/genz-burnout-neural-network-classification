@@ -1,16 +1,38 @@
-*.xlsx
-*.csv
-*.zip
-*.RData
-*.rda
-*.mp4
-*.docx
-*.pptx
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
-.Rhistory
-.Rproj.user/
+.venv/
+venv/
+env/
+
+# Local/raw data
+data/GenZ_dataset.xlsx
+data/*.xlsx
+data/*.csv
+
+# Keep final lightweight result tables
+!results/*.csv
+!results/**/*.csv
+
+# Model artifacts and tuner checkpoints
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+checkpoints/
+models/
+weights/
+logs/
+keras_tuner*/
+results/keras_tuner*/
+results/best_model.keras
+
+# Temporary update folders
+_update_final/
+
+# System files
 .DS_Store
 Thumbs.db
-
